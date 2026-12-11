@@ -3,14 +3,13 @@ import chipdark from "../../assets/cards/CardColorSelectionPage/Borders/chip-car
 import chiplight from "../../assets/cards/CardColorSelectionPage/Borders/chip-card-2.png";
 import BorderOne from "../../assets/cards/CardColorSelectionPage/Borders/border-card-1.png";
 import LogoForPinkcard from "../../assets/cards/CardColorSelectionPage/CardLogo/logo-card-1.png";
-import bgBlack from "../../assets/cards/CardColorSelectionPage/background/bg-shiny-black.png";
 import "../CustomizeCardPage/CardColorSelectionPage.css";
 import { CardBgImageData, CardBorderData, CardColorsData, CardlogoData } from "./data/data";
 
 export const CardColorSelection = () => {
 	const [Index, setIndex] = useState(0);
 	const [chip, setChip] = useState(chiplight);
-	const [cardBackground, setCardBackground] = useState(CardBgImageData);
+	const [cardBackground] = useState(CardBgImageData);
 	const [bg, setBg] = useState<any>([]);
 	const [border, setBorder] = useState<any>(BorderOne);
 	const [cardLogo, setCardLogo] = useState<any>(LogoForPinkcard);
@@ -27,7 +26,7 @@ export const CardColorSelection = () => {
 		const newvalue = cardBackground.filter((value, index) => {
 			return index === Index;
 		});
-		const back = bg.filter((value: any) => {
+		bg.forEach((value: any) => {
 			if (value.id === 4 || value.id === 1) {
 				setChip(chipdark);
 			} else if (value.id === 5) {
@@ -37,7 +36,9 @@ export const CardColorSelection = () => {
 			}
 		});
 		setBg(newvalue);
-		// console.log(back);
+		// Runs only when the selected index changes. Adding bg here would loop,
+		// because this effect sets bg.
+		// eslint-disable-next-line react-hooks/exhaustive-deps
 	}, [Index]);
 
 	const selectCardlogo = (id: number) => {
@@ -82,7 +83,7 @@ export const CardColorSelection = () => {
 													padding: "0.2rem 0.5rem 0rem 0.5rem",
 												}}
 											>
-												<img
+												<img alt="Card logo"
 													src={logo}
 													style={{ width: "100%", height: "100%" }}
 													onClick={() => selectCardlogo(id)}
@@ -105,11 +106,11 @@ export const CardColorSelection = () => {
 								style={{ overflow: "hidden", width: "86%" }}
 							>
 								{bg.map((value: any, Index: number) => {
-									const { id, background } = value;
+									const { background } = value;
 
 									return (
 										<div className='position-relative card'>
-											<img
+											<img alt=""
 												src={border.border}
 												className='position-absolute'
 												style={{ top: "1.5rem", left: "1.5rem", height: "86%" }}
@@ -118,15 +119,15 @@ export const CardColorSelection = () => {
 												className='position-absolute d-flex justify-content-center'
 												style={{ mixBlendMode: "screen" }}
 											>
-												<img src={cardLogo.logo} style={{ width: "100%" }} />
+												<img alt="Card logo" src={cardLogo.logo} style={{ width: "100%" }} />
 											</div>
 											<div
 												className='position-absolute d-flex justify-content-center '
 												style={{ top: "5rem" }}
 											>
-												<img src={chip} style={{ width: "80%" }} />
+												<img alt="Card chip" src={chip} style={{ width: "80%" }} />
 											</div>
-											<img
+											<img alt="Card background"
 												key={Index}
 												src={background}
 												style={{ width: "100%", height: "100%", margin: "auto" }}
@@ -179,7 +180,7 @@ export const CardColorSelection = () => {
 													}}
 													className='pt-2'
 												>
-													<img
+													<img alt="Card border"
 														src={border}
 														style={{ width: "100%", height: "100%", mixBlendMode: "plus-lighter" }}
 														className='p-1'

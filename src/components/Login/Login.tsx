@@ -1,12 +1,10 @@
-import React, { useState, useContext } from 'react'
+import React, { useState } from 'react'
 import { Logo } from '../AnimatedLogo/Logo'
 import '../Login/Login.css'
 import mobileFrame from '../../assets/pages-images/Login/login-m-frame.svg'
-import { Link } from 'react-router-dom'
 import { Register } from '../Register/Register'
 import { LanguageToggle } from '../ui/Language/LanguageToggle'
 import { ThemeToggleButton } from '../theme/ThemeToggleButton'
-import { ThemeContext } from '../../App/App'
 
 type LoginPageChangeThemeProps = {
     changeTheme: () => void;
@@ -14,7 +12,6 @@ type LoginPageChangeThemeProps = {
 }
 
 const SignIn = () => {
-    const lang = useContext(ThemeContext)
     return (
         <>
             <div className='text-light col-10 ms-auto me-auto mt-4'>
@@ -28,7 +25,7 @@ const SignIn = () => {
                     <input type="password" className="form-control custom-input-login-page" id="exampleInputPassword1" />
                 </div>
                 <div className="mb-3 ms-3">
-                    <a style={{ textDecoration: 'underline', fontSize: '12px' }}>Forgot your password?</a>
+                    <button type="button" style={{ textDecoration: 'underline', fontSize: '12px', background: 'none', border: 'none', padding: 0, color: 'inherit' }}>Forgot your password?</button>
                 </div>
                 <div className='d-flex justify-content-end'>
                     <button type="submit" className="btn-login py-px-2-4 bg-green">Login</button>

@@ -3,9 +3,6 @@ import "../AboutUS/About.css";
 import cloudyImage from "../../assets/videos/cloudy-circle.gif";
 // import cardFront from "../../assets/pages-images/about/about-us-card-front.png";
 // import cardBack from "../../assets/pages-images/about/about-us-card-back.png";
-import iconHandshake from "../../assets/icons/ic_handshake.png";
-import iconShield from "../../assets/icons/ic_shield.png";
-import iconStar from "../../assets/icons/ic-star.png";
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { BsShieldCheck } from 'react-icons/bs'
 import { MdHandshake } from 'react-icons/md'
@@ -34,11 +31,11 @@ export const About = () => {
 							<button className='learn-more-btn '>Learn More</button>
 						</motion.div>
 						<motion.div style={{ y, mixBlendMode: 'screen' }} data-aos="fade-down" className='cloudy-img'>
-							<img src={cloudyImage} />
+							<img alt="" src={cloudyImage} />
 						</motion.div>
 						<motion.div className='cards col-5 col-lg-3 d-inline' data-aos="fade-left" style={{ z }}>
-							<img className='cardFront' />
-							<img className='cardBack' />
+							<img alt="" className='cardFront' />
+							<img alt="" className='cardBack' />
 						</motion.div>
 					</div>
 					<div

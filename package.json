@@ -55,5 +55,11 @@
     "@types/react-slick": "^0.23.10",
     "typings": "^2.1.1",
     "video.js": "^8.0.4"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

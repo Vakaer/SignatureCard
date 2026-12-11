@@ -1,8 +1,8 @@
-import React, { useState, useContext } from "react";
+import React, { useContext } from "react";
 import "../forms/SubscribeSave.css";
-import icClose from "./../../assets/icons/ic-close-form.svg";
 import { GrFormClose } from 'react-icons/gr'
 import { ThemeContext } from "../../App/App";
+import { Link } from "react-router-dom";
 
 type SubscribeSaveProps = {
 	onClick: () => void;
@@ -10,11 +10,6 @@ type SubscribeSaveProps = {
 
 export const SubscribeSave = (props: SubscribeSaveProps) => {
 	const lang = useContext(ThemeContext)
-	const fieldSetStyle = {
-		width: "auto",
-		padding: "0 10px",
-		borderBottom: "none",
-	};
 	return (
 		<>
 			<div className='col-md-8 col-lg-4 col-11 form' data-aos='fade-down' data-aos-duration="500">
@@ -54,8 +49,8 @@ export const SubscribeSave = (props: SubscribeSaveProps) => {
 							By clicking SIGN UP NOW, you agree to receive marketing text messages from Lion Card
 							at the number provided, including messages sent by autodialer. Consent is not a
 							condition of any purchase. Message and data rates may apply. Message frequency varies.
-							Reply HELP for help or STOP to cancel. View our <a href='#'>Privacy Policy</a> and
-							<a href='#'>Terms of Service</a>
+							Reply HELP for help or STOP to cancel. View our <Link to='/privacy-policy'>Privacy Policy</Link> and
+							Terms of Service
 						</p>
 						<div className='d-flex flex-row'>
 							<button

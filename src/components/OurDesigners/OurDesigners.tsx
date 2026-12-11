@@ -8,7 +8,6 @@ import next from "../../assets/icons/ic-next.svg";
 
 export const OurDesigners = () => {
 	const [animation, setAnimation] = useState(false);
-	const [playState, setPlayState] = useState('running')
 	const animate = () => {
 		setAnimation(true);
 		setTimeout(() => setAnimation(false), 2000);
@@ -23,9 +22,9 @@ export const OurDesigners = () => {
 							className='d-flex justify-content-center  gap-5 align-items-center'
 							style={{ marginTop: "7rem" }}
 						>
-							<img src={Prev} className='icons' />
+							<img alt="Previous" src={Prev} className='icons' />
 							<div className={` d-flex align-items-center flex-column ${animation ? "card-1" : null}`} >
-								<img src={redCard} style={{ height: '100%', width: '100%' }} />
+								<img alt="Red card" src={redCard} style={{ height: '100%', width: '100%' }} />
 								<div className='mt-4 text-light text-center lh-1'>
 									<p>CARD NAME</p>
 									<p>Lorem ipsum dolor sit amet, consectetur</p>
@@ -33,17 +32,17 @@ export const OurDesigners = () => {
 								</div>
 							</div>
 							<div>
-								<img src={client} style={{ height: "350px", width: "350px" }} />
+								<img alt="Designer" src={client} style={{ height: "350px", width: "350px" }} />
 							</div>
 							<div className={`d-flex align-items-center flex-column ${animation ? "card-2" : null}`}>
-								<img src={zincCard} />
+								<img alt="Zinc card" src={zincCard} />
 								<div className='mt-4 text-light text-center lh-1'>
 									<p>CARD NAME</p>
 									<p>Lorem ipsum dolor sit amet, consectetur</p>
 									<p>Price : 00$</p>
 								</div>
 							</div>
-							<img src={next} onClick={() => animate()} className='icons' />
+							<img alt="Next" src={next} onClick={() => animate()} className='icons' />
 						</div>
 						<div className='text-center ' style={{ marginTop: "5rem" }}>
 							<button
