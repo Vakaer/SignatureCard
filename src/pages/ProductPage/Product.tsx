@@ -1,10 +1,9 @@
 import React, { useState } from "react";
-import cardBlack from "../../assets/cards/card-zinc.png";
 import { ProductCardsData } from "./productData";
 import "../ProductPage/ProductsPage.css";
 
 export const Product = () => {
-	const [product, setProduct] = useState(ProductCardsData);
+	const [product] = useState(ProductCardsData);
 	return (
 		<>
 			{product.map((value: any, index: number) => {
@@ -14,7 +13,7 @@ export const Product = () => {
 					<>
 						<div key={id} className='pb-5 ' data-aos='slide-right'>
 							<div className='card-dimensions'>
-								<img src={image} />
+								<img alt={cardType} src={image} />
 							</div>
 							<div className='pt-1'>
 								<p>{cardType}</p>
@@ -29,7 +28,7 @@ export const Product = () => {
 };
 
 export const BestProducts = () => {
-	const [product, setProduct] = useState(ProductCardsData);
+	const [product] = useState(ProductCardsData);
 	return (
 		<>
 			{product.map((value: any, index: number) => {
@@ -39,7 +38,7 @@ export const BestProducts = () => {
 						<>
 							<div key={id} className='pb-5 ' data-aos='slide-right'>
 								<div className='card-dimensions'>
-									<img src={image} />
+									<img alt={cardType} src={image} />
 								</div>
 								<div className='pt-1'>
 									<p>{cardType}</p>
@@ -49,6 +48,7 @@ export const BestProducts = () => {
 						</>
 					);
 				}
+				return null;
 			})}
 		</>
 	);

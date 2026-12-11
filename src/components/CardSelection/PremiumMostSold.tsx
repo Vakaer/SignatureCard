@@ -1,18 +1,12 @@
 import React, { useState, useEffect } from "react";
 import "../CardSelection/PremiumMostSold.css";
-import blackcard from "../../../assets/cards/card-black.png";
 import { CardData } from "../CardSelection/MostSoldCard/cardData";
-import { TbMathGreater } from "react-icons/tb";
-import { TbMathLower } from "react-icons/tb";
 import nextIcon from "../../assets/icons/ic-next.svg";
 import prevIcon from "../../assets/icons/ic-next.svg";
 import Slider from "react-slick";
 
-interface CardProps { }
 export const PremiumMostSold = () => {
 	const [currentIndex, setCurrentIndex] = useState(0);
-	const [oldIndex, setOldIndex] = useState(0);
-	const [selectedCard, setSelectedCard] = useState();
 	const [cardImage, setCardImage] = useState<{ id: number; image: string }[]>(CardData);
 
 	useEffect(() => { }, [cardImage]);
@@ -102,13 +96,13 @@ export const PremiumMostSold = () => {
 								className='d-flex align-items-center col-7 justify-content-between position-absolute'
 								style={{ top: "22rem" }}
 							>
-								<img
+								<img alt="Next"
 									src={nextIcon}
 									className='slider-btn'
 									style={{ marginLeft: "-1.5rem", cursor: "pointer" }}
 									onClick={() => next(cardImage, currentIndex)}
 								/>
-								<img
+								<img alt="Previous"
 									src={prevIcon}
 									className='slider-btn'
 									style={{ marginRight: "-1.5rem", cursor: "pointer" }}
@@ -128,9 +122,9 @@ export const PremiumMostSold = () => {
 										<Slider {...settings}>
 											<div className='d-flex flex-row gap-2' >
 												{cardImage.map((value: any, index: number) => {
-													const { id, image } = value;
+													const { image } = value;
 
-													return <img key={index} src={image} />;
+													return <img alt="Card design" key={index} src={image} />;
 												})}
 											</div>
 										</Slider>
@@ -153,17 +147,18 @@ export const PremiumMostSold = () => {
 															backgroundColor: "#8080808c",
 														}}
 													>
-														<img key={id} src={image} />
+														<img alt="Card design" key={id} src={image} />
 													</div>
 												</div>
 											);
 										} else
 											return (
 												<div style={{ backgroundColor: "#262525" }}>
-													<img key={id} src={image} onClick={() => MoveArray(id)} />
+													<img alt="Card design" key={id} src={image} onClick={() => MoveArray(id)} />
 												</div>
 											);
 									}
+									return null;
 								})}
 							</div>
 						</div>

@@ -1,5 +1,4 @@
 import React from "react";
-import icPlay from "../assets/icons/ic_play.svg";
 
 type GenericButtonProps = {
 	children: any;

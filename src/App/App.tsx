@@ -4,14 +4,13 @@ import Navbar from "../components/Navabar";
 import "./App.css";
 
 import { LandingPage } from "../pages/LandingPage/LandingPage";
-import { Route, Router, Routes, useLocation } from "react-router-dom";
+import { Route, Routes, useLocation } from "react-router-dom";
 import { ProductsPage } from "../pages/ProductPage/ProductsPage";
 import { CardColorSelection } from "../pages/CustomizeCardPage/CardColorSelectionPage";
 import { BehindTheScenes } from "../pages/BehindTheScenes/BehindTheScenes";
 import { Login } from "../components/Login/Login";
 import { createContext } from "react";
 import { useTranslation } from "../hooks/useTranslation";
-import { PrivacyPolicy } from "../components/PrivacyPolicy/PrivacyPolicy";
 import { PrivacyPolicyPage } from "../pages/PrivacyPolicyPage/PrivacyPolicyPage";
 
 interface ThemeContextInterface {

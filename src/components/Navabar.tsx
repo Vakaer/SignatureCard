@@ -1,10 +1,9 @@
-import React, { useEffect, useState } from "react";
-import icPlay from "../assets/icons/ic_play.svg";
+import React from "react";
 import "../components/Navbar.css";
 import ProductButton from "./ui/ProductButton";
 import { FiPlay } from 'react-icons/fi'
 import NavbarMenuButton from "../layouts/NavbarMenuButton";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { Logo } from "./AnimatedLogo/Logo";
 import { HiShoppingCart } from 'react-icons/hi'
 import { BiSearch } from 'react-icons/bi'
@@ -16,17 +15,6 @@ interface NavbarProps {
 
 
 function Navbar(props: NavbarProps) {
-	const navigate = useNavigate();
-	const location = useLocation();
-	const pathname = location.pathname;
-	// console.log(pathname);
-
-	const blackbgStyle = {
-		backgroundColor: "#000",
-	};
-	const transparentBgStyle = {
-		backgroundColor: "#000",
-	};
 
 
 

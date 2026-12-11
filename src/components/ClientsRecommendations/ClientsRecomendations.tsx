@@ -25,35 +25,35 @@ export const ClientsRecomendations = () => {
 							>
 								<div className='d-flex flex-column' data-aos='fade-right' data-aos-duration='500'>
 									<div className='text-center lh-1'>
-										<img src={client} className='border-radius-50' />
+										<img alt="Client" src={client} className='border-radius-50' />
 										<h5 className='mt-3'>Client Name</h5>
 										<p>Lorem ipsum</p>
 									</div>
 								</div>
 								<div className='d-flex flex-column' data-aos='fade-right' data-aos-duration='1000'>
 									<div className='text-center lh-1'>
-										<img src={client} className='border-radius-50' />
+										<img alt="Client" src={client} className='border-radius-50' />
 										<h5 className='mt-3'>Client Name</h5>
 										<p>Lorem ipsum</p>
 									</div>
 								</div>
 								<div className='d-flex flex-column' data-aos='fade-right' data-aos-duration='1500'>
 									<div className='text-center lh-1'>
-										<img src={client} className='border-radius-50' />
+										<img alt="Client" src={client} className='border-radius-50' />
 										<h5 className='mt-3'>Client Name</h5>
 										<p>Lorem ipsum</p>
 									</div>
 								</div>
 								<div className='d-flex flex-column' data-aos='fade-right' data-aos-duration='2000'>
 									<div className='text-center lh-1'>
-										<img src={client} className='border-radius-50' />
+										<img alt="Client" src={client} className='border-radius-50' />
 										<h5 className='mt-3'>Client Name</h5>
 										<p>Lorem ipsum</p>
 									</div>
 								</div>
 								<div className='d-flex flex-column' data-aos='fade-right' data-aos-duration='2500'>
 									<div className='text-center lh-1'>
-										<img src={client} className='border-radius-50' />
+										<img alt="Client" src={client} className='border-radius-50' />
 										<h5 className='mt-3'>Client Name</h5>
 										<p>Lorem ipsum</p>
 									</div>
@@ -64,36 +64,36 @@ export const ClientsRecomendations = () => {
 									<h4 className='rotation clients'>Clients</h4>
 									{/* <div className='border-left ms-3'></div> */}
 									<div className='d-flex flex-wrap justify-content-around flex-row gap-2' data-aos='fade-up' data-aos-duration='500'>
-										<img src={logo1} className='blend-mode' />
-										<img src={logo2} className='blend-mode' />
-										<img src={logo3} className='blend-mode' />
-										<img src={logo4} className='blend-mode' />
-										<img src={logo5} className='blend-mode' />
-										<img src={logo6} className='blend-mode' />
-										<img src={logo7} className='blend-mode' />
-										<img src={logo8} className='blend-mode' />
-										<img src={logo9} className='blend-mode' />
-										<img src={logo1} className='blend-mode' />
-										<img src={logo2} className='blend-mode' />
-										<img src={logo3} className='blend-mode' />
+										<img alt="Client logo" src={logo1} className='blend-mode' />
+										<img alt="Client logo" src={logo2} className='blend-mode' />
+										<img alt="Client logo" src={logo3} className='blend-mode' />
+										<img alt="Client logo" src={logo4} className='blend-mode' />
+										<img alt="Client logo" src={logo5} className='blend-mode' />
+										<img alt="Client logo" src={logo6} className='blend-mode' />
+										<img alt="Client logo" src={logo7} className='blend-mode' />
+										<img alt="Client logo" src={logo8} className='blend-mode' />
+										<img alt="Client logo" src={logo9} className='blend-mode' />
+										<img alt="Client logo" src={logo1} className='blend-mode' />
+										<img alt="Client logo" src={logo2} className='blend-mode' />
+										<img alt="Client logo" src={logo3} className='blend-mode' />
 									</div>
 								</div>
 								<div className='Brands mt-5 d-flex  flex-row align-items-center'>
 									<h4 className='rotation brands'>Brands</h4>
 									{/* <div className='border-left ms-3'></div> */}
 									<div className='d-flex flex-row justify-content-around flex-wrap  gap-2' data-aos='fade-down' data-aos-duration='500'>
-										<img src={logo1} className='blend-mode' />
-										<img src={logo2} className='blend-mode' />
-										<img src={logo3} className='blend-mode' />
-										<img src={logo4} className='blend-mode' />
-										<img src={logo5} className='blend-mode' />
-										<img src={logo6} className='blend-mode' />
-										<img src={logo7} className='blend-mode' />
-										<img src={logo8} className='blend-mode' />
-										<img src={logo9} className='blend-mode' />
-										<img src={logo1} className='blend-mode' />
-										<img src={logo2} className='blend-mode' />
-										<img src={logo3} className='blend-mode' />
+										<img alt="Client logo" src={logo1} className='blend-mode' />
+										<img alt="Client logo" src={logo2} className='blend-mode' />
+										<img alt="Client logo" src={logo3} className='blend-mode' />
+										<img alt="Client logo" src={logo4} className='blend-mode' />
+										<img alt="Client logo" src={logo5} className='blend-mode' />
+										<img alt="Client logo" src={logo6} className='blend-mode' />
+										<img alt="Client logo" src={logo7} className='blend-mode' />
+										<img alt="Client logo" src={logo8} className='blend-mode' />
+										<img alt="Client logo" src={logo9} className='blend-mode' />
+										<img alt="Client logo" src={logo1} className='blend-mode' />
+										<img alt="Client logo" src={logo2} className='blend-mode' />
+										<img alt="Client logo" src={logo3} className='blend-mode' />
 									</div>
 								</div>
 							</div>

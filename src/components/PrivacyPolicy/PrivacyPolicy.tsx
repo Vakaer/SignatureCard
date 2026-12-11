@@ -1,8 +1,6 @@
 import React from 'react'
-import Navbar from '../Navabar'
 import './PrivacyPolicy.css'
 import { Footer } from '../Footer/Footer'
-import { relative } from 'path'
 
 export const PrivacyPolicy = () => {
   return (

@@ -3,7 +3,7 @@ import { ThemeContext } from '../../../App/App'
 
 export const LanguageToggle = () => {
     const lang = useContext(ThemeContext)
-    const [language, setLanguage] = useState(true)
+    const [language] = useState(true)
     return (
         <>
             <div>

@@ -2,7 +2,7 @@ import React from "react";
 import "../Footer/Footer.css";
 import iconLanguage from "../../assets/icons/ic-language.svg";
 import iconArrow from "../../assets/icons/ic-arrow-down.svg";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import { BsInstagram, BsTwitter, BsYoutube, BsWechat, BsSinaWeibo } from 'react-icons/bs'
 import { FaFacebookF, FaPinterestP, FaLinkedinIn } from 'react-icons/fa'
 import { ImPlay2 } from 'react-icons/im'
@@ -24,12 +24,12 @@ export const Footer = () => {
 							style={{ width: "90%" }}
 						>
 							<span>
-								<img src={iconArrow} className='icon' />
+								<img alt="" src={iconArrow} className='icon' />
 								Language
 							</span>
 							<span>
 								Accessibility
-								<img src={iconLanguage} className='icon' />
+								<img alt="Language" src={iconLanguage} className='icon' />
 							</span>
 						</div>
 						<div

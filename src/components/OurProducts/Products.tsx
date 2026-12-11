@@ -4,20 +4,8 @@ import ProductButton from "../ui/ProductButton";
 import pinkcard from "../../assets/cards/card-pink.png";
 import yellowcard from "../../assets/cards/card-yellow.png";
 import blackcard from "../../assets/cards/card-black.png";
-import Metal from "../../assets/cards/CardMaterials/material_metal.svg";
-import Premium from "../../assets/cards/CardMaterials/material_premium.svg";
-import Diamond from "../../assets/cards/CardMaterials/material_diamond.svg";
-import colorHalfYellow from "../../assets/CardColors/color-half-yellow.svg";
-import colorHalfBlue from "../../assets/CardColors/color-half-blue.svg";
-import colorPink from "../../assets/CardColors/color-pink.svg";
-import colorYellow from "../../assets/CardColors/color-yellow.svg";
-import colorCustom from "../../assets/CardColors/color-custom.svg";
-import iconCall from "../../assets/icons/ic-white-call.svg";
-import iconAdd from "../../assets/icons/ic-white-add.svg";
-import iconLocation from "../../assets/icons/ic-white-location.svg";
 import { ProductCard } from "../ui/ProductCard/ProductCard";
 import { useNavigate } from "react-router-dom";
-import Navbar from "../Navabar";
 import { motion, useScroll, useTransform } from 'framer-motion'
 
 

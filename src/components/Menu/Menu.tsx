@@ -1,14 +1,5 @@
-import { useState } from "react";
 import Modal from "../ui/Modal";
 import "../Menu/Menu.css";
-import cross from "../../assets/icons/dark/ic_close_dark.svg";
-import facebook from "../../assets/icons/ic_facebook.svg";
-import instagram from "../../assets/icons/ic_intsagram.svg";
-import pinterest from "../../assets/icons/ic_pinterest.svg";
-import spotify from "../../assets/icons/ic_spotify.svg";
-import twitter from "../../assets/icons/ic_twitter.svg";
-import youtube from "../../assets/icons/ic_youtube.svg";
-import { AiOutlineClose } from 'react-icons/ai'
 import { FaFacebookF, FaPinterestP, FaSpotify } from 'react-icons/fa'
 import { BsInstagram, BsTwitter, BsYoutube } from 'react-icons/bs'
 import { ThemeToggleButton } from "../theme/ThemeToggleButton";

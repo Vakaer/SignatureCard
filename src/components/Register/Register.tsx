@@ -25,7 +25,7 @@ export const Register = () => {
                 <input type="number" className="form-control custom-input-register-page" id="exampleInputPassword1" />
             </div>
             <div className="mb-1 ms-3">
-                <a style={{ textDecoration: 'underline', fontSize: '12px' }}>Forgot your password?</a>
+                <button type="button" style={{ textDecoration: 'underline', fontSize: '12px', background: 'none', border: 'none', padding: 0, color: 'inherit' }}>Forgot your password?</button>
             </div>
             <div className='d-flex justify-content-end'>
                 <button type="submit" className="btn-login py-px-2-4 bg-green">Register</button>

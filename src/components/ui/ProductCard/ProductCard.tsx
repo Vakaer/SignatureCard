@@ -1,7 +1,5 @@
 import React from "react";
 import "../../OurProducts/Products.css";
-import ProductButton from "../ProductButton";
-import pinkcard from "../../../assets/cards/card-pink.png";
 import Metal from "../../../assets/cards/CardMaterials/material_metal.svg";
 import Premium from "../../../assets/cards/CardMaterials/material_premium.svg";
 import Diamond from "../../../assets/cards/CardMaterials/material_diamond.svg";
@@ -34,7 +32,7 @@ export const ProductCard = (
 		<>
 			<div className='credit-card m-auto credit-card-inner ' data-aos="zoom-in-left" data-aos-duration="500" onClick={onClick}>
 				<div className={className}>
-					<img src={cardImage} style={{ width: "100%", height: "100%" }} />
+					<img alt="Card" src={cardImage} style={{ width: "100%", height: "100%" }} />
 				</div>
 				<div className='card-title-wrapper'>
 					<h6 className='text-center m-0 card-title' style={{ letterSpacing: "2px" }}>
@@ -45,31 +43,31 @@ export const ProductCard = (
 				<div className='d-flex flex-row card-material-wrapper p-lg-3 gap-4 justify-content-center'>
 					<div className='d-flex material  flex-column'>
 						<span className='material-name'>METAL</span>
-						<img src={Metal} />
+						<img alt="Metal" src={Metal} />
 					</div>
 					<div className='d-flex material flex-column '>
 						<span className='material-name'>PREMIUM</span>
-						<img src={Premium} />
+						<img alt="Premium" src={Premium} />
 					</div>
 					<div className='d-flex material flex-column'>
 						<span className='material-name'>DIAMOND</span>
-						<img src={Diamond} />
+						<img alt="Diamond" src={Diamond} />
 					</div>
 				</div>
 				<div className='colors d-flex justify-content-center gap-2 mt-5 mb-3 align-items-center flex-column'>
 					<span className='material-name'>COLORS</span>
 					<div className='d-flex justify-content-around gap-2'>
-						<img src={colorHalfBlue} className='color' />
-						<img src={colorHalfYellow} className='color' />
-						<img src={colorPink} className='color' />
-						<img src={colorYellow} className='color' />
-						<img src={colorCustom} className='color' />
+						<img alt="Half blue" src={colorHalfBlue} className='color' />
+						<img alt="Half yellow" src={colorHalfYellow} className='color' />
+						<img alt="Pink" src={colorPink} className='color' />
+						<img alt="Yellow" src={colorYellow} className='color' />
+						<img alt="Custom color" src={colorCustom} className='color' />
 					</div>
 				</div>
 				<div className='d-flex justify-content-center mb-2 gap-3'>
-					<img src={iconCall} className='action-icons' />
-					<img src={iconLocation} className='action-icons' />
-					<img src={iconAdd} className='action-icons' />
+					<img alt="Call" src={iconCall} className='action-icons' />
+					<img alt="Location" src={iconLocation} className='action-icons' />
+					<img alt="Add" src={iconAdd} className='action-icons' />
 				</div>
 			</div>
 		</>

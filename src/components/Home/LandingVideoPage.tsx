@@ -1,17 +1,15 @@
-import React, { Fragment, useState, useContext } from "react";
+import React, { Fragment, useState } from "react";
 import "../Home/LandingVideoPage.css";
 import particles from '../../assets/videos/particles.gif'
 import { AiOutlineArrowRight } from "react-icons/ai";
 import { SubscribeSave } from "../forms/SubscribeSave";
 import ProductButton from "../ui/ProductButton";
 import { Link } from "react-router-dom";
-import { motion, useScroll, useTransform } from "framer-motion";
-import { ThemeContext } from "../../App/App";
+import { motion } from "framer-motion";
 import {GoPlus} from 'react-icons/go'
 
 export const LandingVideoPage = () => {
 	const [formIsVisible, setFormIsVisible] = useState(true);
-	const lang = useContext(ThemeContext)
 	const hideFormHandler = () => {
 		setFormIsVisible(false);
 	};
@@ -40,7 +38,7 @@ export const LandingVideoPage = () => {
 								<h4 className='LandingPageHeading'>WHERE MONEY LIVES</h4>
 
 								<div style={{ mixBlendMode: 'screen', height: '120px' }} >
-									<img src={particles} className="w-100 h-100" />
+									<img alt="" src={particles} className="w-100 h-100" />
 								</div>
 
 							</div>
